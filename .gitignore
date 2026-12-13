@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.vscode/
+coverage/
+backups/
+
+.data/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk

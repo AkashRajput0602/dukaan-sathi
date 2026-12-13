@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug build only: lets the demo phone reach a server on the same Wi-Fi without a certificate. -->
+<network-security-config xmlns:tools="http://schemas.android.com/tools"><base-config cleartextTrafficPermitted="true" tools:ignore="InsecureBaseConfiguration" /></network-security-config>

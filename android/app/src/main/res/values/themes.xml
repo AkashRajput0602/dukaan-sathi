@@ -1,0 +1,7 @@
+<resources>
+    <color name="brand">#1D52BC</color>
+    <style name="Theme.DukaanSaathi" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorPrimary">@color/brand</item>
+    </style>
+</resources>
